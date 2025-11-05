@@ -1,0 +1,7 @@
+{
+  "name": "L'Ecole & Moi",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
